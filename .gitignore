@@ -2,6 +2,10 @@
 dac161s997.pdf
 *.pdf.bak
 
+# Documentos pesados: van como adjuntos del release, no en el repo
+extras/docs/*.pdf
+extras/docs/esquematico_conexion.png
+
 # Herramientas locales
 .clangd
 build/

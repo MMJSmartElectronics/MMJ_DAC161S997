@@ -14,7 +14,7 @@ DAC161.update();         // en loop(): mantiene vivo el watchdog del chip
 
 ## Hardware probado
 
-![Banco de pruebas](extras/docs/esquematico_conexion.png)
+![Banco de pruebas](extras/docs/esquematico_conexion.jpg)
 
 InkaLogic IA S3 Basic (ESP32-S3) con la InkaBUS 4-20MA en el slot mikroBUS 3. El lazo es de 12-24 VDC, con una resistencia de 100 Ω en serie: el multímetro mide la caída de tensión, y **1 mA equivale a 0,1 V**.
 
@@ -87,7 +87,7 @@ Con dos placas en el mismo bus: `DAC161S997Class salidaB;` y `salidaB.begin(CS2)
 
 ## Documentación
 
-- `extras/docs/Guia_MMJ_DAC161S997.pdf`: teoría del lazo 4-20 mA, diseño de la API, C++ embebido portable y errores reales con su corrección.
+- **Guía en PDF** (adjunta en [Releases](https://github.com/MMJSmartElectronics/MMJ_DAC161S997/releases)): teoría del lazo 4-20 mA, diseño de la API, C++ embebido portable y errores reales con su corrección.
 - Datasheet del chip: <https://www.ti.com/product/DAC161S997>
 
 ## Licencia

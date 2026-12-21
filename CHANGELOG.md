@@ -11,7 +11,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 - Diagnósticos: `readStatus()`, `loopError()`, `loopErrorLatched()`, `spiTimeout()`, `errorLevelHigh()`.
 - `reset()` por software que restaura configuración y última corriente (copias sombra).
 - Ejemplos: `BasicCurrent`, `SerialSetpoint`, `Diagnostics`, `ErrorLevels`.
-- Guía de diseño y uso en PDF (`extras/docs`).
+- Guía de diseño y uso en PDF, adjunta al release.
 
 ### Pruebas
 - ESP32-S3 (InkaLogic IA S3 Basic) + InkaBUS 4-20MA, lazo 12-24 VDC: todas las funciones públicas.
