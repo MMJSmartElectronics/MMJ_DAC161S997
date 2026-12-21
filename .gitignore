@@ -1,0 +1,13 @@
+# Datasheet de TI (copyright): no se publica, ver el enlace en el README
+dac161s997.pdf
+*.pdf.bak
+
+# Herramientas locales
+.clangd
+build/
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
